@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siap Pendadaran Manajemen</title>
+<meta name="claude:search" content="Aplikasi belajar interaktif untuk ujian pendadaran jurusan manajemen. Pengguna membaca ringkasan materi SDM, keuangan, operasional, dan pemasaran, membalik flashcard, mengerjakan kuis pilihan ganda, berlatih simulasi sidang dengan timer, dan mencentang berkas pendaftaran. Tampilan ramah ponsel dengan warna berbeda per bidang dan mode gelap. Mirip aplikasi flashcard atau bank soal ujian skripsi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#beranda">Siap <b>Pendadaran</b></a>
+  <nav class="scroll" id="nav">
+    <a href="#beranda" data-n="beranda">Beranda</a>
+    <a href="#sdm" data-n="sdm">SDM</a>
+    <a href="#keuangan" data-n="keuangan">Keuangan</a>
+    <a href="#operasional" data-n="operasional">Operasional</a>
+    <a href="#pemasaran" data-n="pemasaran">Pemasaran</a>
+    <a href="#simulasi" data-n="simulasi">Simulasi sidang</a>
+    <a href="#checklist" data-n="checklist">Berkas</a>
+    <a href="#sumber" data-n="sumber">Sumber</a>
+  </nav>
+</header>
+<main id="app"><p class="wrap">Memuat materi…</p></main>
+<footer class="foot wrap">Prototipe belajar bersama. Progres tersimpan di browser perangkat masing-masing.</footer>
+<script src="data/sdm.js"></script>
+<script src="data/keuangan.js"></script>
+<script src="data/operasional.js"></script>
+<script src="data/pemasaran.js"></script>
+<script src="data/umum.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
